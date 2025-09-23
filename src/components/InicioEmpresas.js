@@ -6,14 +6,15 @@ export default function InicioEmpresas({ empresa }) {
   const [totalDonado, setTotalDonado] = useState(0);
 
   async function fetchData() {
-    if (!empresa) return; // ⬅ aseguramos que existe
+    if (!empresa) return;
     try {
       const res = await fetch(
         `http://localhost:8080/empresa/${empresa.empresaid}/dashboard`
       );
       const data = await res.json();
-      setSucursales(data.sucursales);
-      setTotalDonado(data.totalDonado);
+
+      setSucursales(Array.isArray(data.sucursales) ? data.sucursales : []);
+      setTotalDonado(data.totalDonado || 0);
     } catch (err) {
       console.error("Error cargando datos:", err);
     }
@@ -29,7 +30,7 @@ export default function InicioEmpresas({ empresa }) {
 
   return (
     <div className="inicio-container">
-      <h1 className="titulo">Bienvenido, {empresa.nombre}</h1>
+      <h1 className="titulo">Bienvenido, {empresa.usuario}</h1>
       <p className="total">
         Total donado: <strong>${totalDonado}</strong>
       </p>
@@ -81,7 +82,7 @@ export default function InicioEmpresas({ empresa }) {
 
   async function eliminarSucursal(id) {
     if (!window.confirm("¿Seguro que quieres eliminar esta sucursal?")) return;
-    await fetch(`http://localhost:3306/sucursales/${id}`, {
+    await fetch(`http://localhost:8080/sucursales/${id}`, {
       method: "DELETE",
     });
     fetchData();

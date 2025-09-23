@@ -1,47 +1,70 @@
-# EcoPay
+# Getting Started with Create React App
 
-- ## ¿Cuál es el problema?
-    La falta de concientización y toma de acción sobre los problemas ambientales ha cobrado factura hasta el día de hoy. Las campañas costosas, cuotas por transferencia así como la indiferencia de la población han sido grandes obstáculos para erradicar esta problemática tan importante.
+This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-- ## ¿Qué tecnología usarán?
-    Se utilizarán  las siguientes tecnologías:
-    - Node.js
-    - React.js
-    - Supabase (PostgreSQL)
+## Available Scripts
 
-- ## ¿Cuál es la solución?
-    EcoPay permitirá a los compradores de las empresas participantes redondear sus compras, de forma que este redondeo sea donado directamente a una organización ambiental usando la API de Open Payments de Interledger.
-    De esta manera las donaciones serán transparentes, rastreables, en tiempo real y con las tarifas más eficientes, logrando así un mayor impacto en pro de éstas causas. Todo esto sin modificar de manera radical el modelo de negocio de las empresas ni la forma de vida de los compradores.
+In the project directory, you can run:
 
-- ## ¿Cuáles son los beneficios?
-    - Permite el rastreo y transparencia en las donaciones de los compradores.
-    - Se automatiza laas donaciones en periodos de tiempo convenientes para cada empresa (ejemplo: al final decada día).
-    - Fácil implementación sin modificar los modelos de negocio de las empresas participantes.
-    - Afectaciones mpinimas a la economía de los compradores cotidianos.
-    - Rutas eficientes y con la menor cuota posible, maximizando el dinero recaudado.
+### `npm start`
 
-- ## ¿Cuál es su arquitectura/stack simple?
-```text
-React (Frontend)  <---->  API REST en Node.js (Backend)  <---->  Supabase (DB en PostgreSQL)  
-                                        |  
-                                        v  
-                              Open Payments API (Interledger)
-```
+Runs the app in the development mode.\
+Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-- ## ¿Qué funciones son indispensables?
-    - Registro de empresas participantes.
-    - Registro de causas/organizaciones ambientales.
-    - API para registrar compras y calcular el redondeo.
-    - Ejecución de la donación vía Open Payments.
-    - Panel para ver el historial de donaciones y reportes.
-    - Rastreo de las donaciones por comprador.
+The page will reload when you make changes.\
+You may also see any lint errors in the console.
 
-- ## ¿Quién será responsable de construir qué parte?
-    - Diego Malvaez Sanchez
-        - Lider de equipo
-        - Desarrollador Backend
-    - Jonathan Iván Rojas Romero
-        - Desarrollador FullStack
-    - Leandro Enrique Silva Lejarazo
-        - DB manager
-        - Desarrollador Backend
+### `npm test`
+
+Launches the test runner in the interactive watch mode.\
+See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+
+### `npm run build`
+
+Builds the app for production to the `build` folder.\
+It correctly bundles React in production mode and optimizes the build for the best performance.
+
+The build is minified and the filenames include the hashes.\
+Your app is ready to be deployed!
+
+See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+
+### `npm run eject`
+
+**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+
+If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+
+Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+
+You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+
+## Learn More
+
+You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+
+To learn React, check out the [React documentation](https://reactjs.org/).
+
+### Code Splitting
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+
+### Analyzing the Bundle Size
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+
+### Making a Progressive Web App
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+
+### Advanced Configuration
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+
+### Deployment
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+
+### `npm run build` fails to minify
+
+This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
